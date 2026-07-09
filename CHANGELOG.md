@@ -3,6 +3,14 @@
 All notable changes to the n8n-nodes-druva-msp package will be documented in this file.
 
 
+## [1.7.1] - 2026-07-09
+
+### Fixed
+
+- **AI Tools — pnpm-strict-isolated n8n registration**: moved `zod` from `devDependencies` to `dependencies` so `schema-generator.ts` can import at node-registration time on pnpm-strict-isolated hosts (n8n ≥2.29.x).
+- **AI Tools — pnpm-strict-isolated n8n runtime resolution**: upgraded `runtime.ts` to deferred n8n-owned-tree resolution (`require.main` + positive `require.cache` anchors via `@n8n/n8n-nodes-langchain`, `n8n-workflow`, `n8n-core`, `@langchain/classic`) so LangChain/`zod` resolve from n8n's module tree at execution time, preserving `instanceof ZodType` identity.
+
+
 ## [1.7.0] - 2026-05-12
 
 ### Added

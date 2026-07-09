@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-druva-msp",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "description": "n8n node for Druva MSP API integration",
   "keywords": [
     "n8n-community-node-package",
@@ -41,6 +41,9 @@
       "dist/nodes/DruvaMSP/DruvaMspAiTools.node.js"
     ]
   },
+  "dependencies": {
+    "zod": "^3.25.67"
+  },
   "devDependencies": {
     "@langchain/core": "^0.3.80",
     "@types/express": "^4.17.21",
@@ -60,10 +63,15 @@
     "n8n-workflow": "^1.70.0",
     "prettier": "^3.5.3",
     "ts-jest": "^29.3.0",
-    "typescript": "^5.3.3",
-    "zod": "^3.25.67"
+    "typescript": "^5.3.3"
   },
   "peerDependencies": {
+    "@langchain/core": "*",
     "n8n-workflow": ">=1.0.0"
+  },
+  "peerDependenciesMeta": {
+    "@langchain/core": {
+      "optional": true
+    }
   }
 }
