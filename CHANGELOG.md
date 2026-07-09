@@ -3,6 +3,13 @@
 All notable changes to the n8n-nodes-druva-msp package will be documented in this file.
 
 
+## [1.8.0] - 2026-07-09
+
+### Changed
+
+- **peerDependencies**: align `n8n-workflow` to `"*"` for consistency with other msoukhomlinov `n8n-nodes-*` packages ([#4](https://github.com/msoukhomlinov/n8n-nodes-druva-msp/issues/4)). No runtime behaviour change.
+
+
 ## [1.7.1] - 2026-07-09
 
 ### Fixed
